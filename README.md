@@ -2,4 +2,4 @@
 
 The built Math Facts website, served by GitHub Pages at https://mathfacts.ptlc.ca. The source is in the private repo math-facts-printer (`npm run build:web`).
 
-Last published 2026-12-14 12:03 UTC
+Last published 2026-12-14 12:07 UTC
